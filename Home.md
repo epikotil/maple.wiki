@@ -5,5 +5,10 @@ Arsitektur website mengacu pada desain sebuah website,atau dimana komponen yang 
 
 Agar dapat merealisasikan hal-hal tersebut, pengembangan website Maple akan menggunakan framework Bootsrap dengan basis bahasa pemrograman CSS untuk mengoptimalkan sisi front-end dari website Maple. Kemudian website Maple dibangun menggunakan bahasa pemrograman HTML,CSS dan PHP dan basis data MySQL yang dibantu dengan penggunaan XAMPP sebagai server web lokal dengan URL localhost. Kebutuhan untuk menjalankan sistem ini adalah sebuah komputer yang dilengkapi dengan server  web local dan web browser.
 
+## Fitur Utama Maple
+Berdasarkan rancangan pada arsitektur website Maple dan tujuan awal dari website Maple, maka fitur utama yang kami kembangkan dari Website Maple adalah menyediakan Tes TOEFL secara cepat dan ringkas dimana hasil dari tes ini dapat dijadikan acuan oleh pengguna terkait sejauh apa pemahaman dan kemampuan pengguna dalam belajar Bahasa Inggris. 
+
+## Fungsi CRUD pada Website Maple
+CRUD merupakan akronim dari Create, Read, Update, dan Delete. Operasi CRUD adalah manipulasi data paling mendasar dalam database. Dalam website Maple, beberapa fungsi dapat dilakukan oleh admin dan pengguna. Pengguna (user) dapat mendaftarkan diri dan membuat akun sehingga dapat log in ke dalam sistem, mengakses soal dan materi, mengubah password, melihat skor hasil TOEFL hingga melakukan purchase pembelajaran TOEFL yang lebih intensif. Sedangkan admin memiliki hak akses untuk mengelola soal-soal dalam sistem, mengelola akun pengguna, melihat daftar user dan skor TOEFL, mengelola purchasing yang dilakukan oleh user, menghapus konten dan akun pengguna. Dalam realisasi fungsi, dilakukan penjabaran entitas yang digunakan dalam pengembangan basis data website. Setelah menentukan entitas yang terlibat dalam tiap fungsi dan proses sistem, maka ditentukan atribut dari tiap entitas tersebut. Tabel entitas dan atribut terdapat pada tabel berikut: 
 
 
