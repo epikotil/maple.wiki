@@ -11,4 +11,5 @@ Berdasarkan rancangan pada arsitektur website Maple dan tujuan awal dari website
 ## Fungsi CRUD pada Website Maple
 CRUD merupakan akronim dari Create, Read, Update, dan Delete. Operasi CRUD adalah manipulasi data paling mendasar dalam database. Dalam website Maple, beberapa fungsi dapat dilakukan oleh admin dan pengguna. Pengguna (user) dapat mendaftarkan diri dan membuat akun sehingga dapat log in ke dalam sistem, mengakses soal dan materi, mengubah password, melihat skor hasil TOEFL hingga melakukan purchase pembelajaran TOEFL yang lebih intensif. Sedangkan admin memiliki hak akses untuk mengelola soal-soal dalam sistem, mengelola akun pengguna, melihat daftar user dan skor TOEFL, mengelola purchasing yang dilakukan oleh user, menghapus konten dan akun pengguna. Dalam realisasi fungsi, dilakukan penjabaran entitas yang digunakan dalam pengembangan basis data website. Setelah menentukan entitas yang terlibat dalam tiap fungsi dan proses sistem, maka ditentukan atribut dari tiap entitas tersebut. Tabel entitas dan atribut terdapat pada tabel berikut: 
 
+![](https://photos.app.goo.gl/7zVeDqQi8P63RgPN9)
 
